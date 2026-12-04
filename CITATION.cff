@@ -7,18 +7,18 @@ license: Apache-2.0
 authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: "https://orcid.org/0000-0001-5839-5197"
 doi: "10.5281/zenodo.24385573"
-url: https://supermatics.io/research/holstein-defect-insertion-limits
-repository-code: "https://github.com/SuperMatics-Inc/holstein-defect-insertion-limits"
+url: https://doi.org/10.5281/zenodo.24385569
+repository-code: "https://github.com/davrens101/holstein-defect-insertion-limits"
 preferred-citation:
   type: article
   title: "Limits of defect-insertion bounds for slow-phonon pair order in the Holstein model"
   authors:
     - family-names: Rens
       given-names: Davis
-      affiliation: SuperMatics Inc.
+      affiliation: SuperMatics (acquired 2026)
       orcid: "https://orcid.org/0000-0001-5839-5197"
   doi: "10.5281/zenodo.24385569"
   year: 2026

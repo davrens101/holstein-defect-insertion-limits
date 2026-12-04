@@ -1,16 +1,18 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/holstein-defect-insertion-limits; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24385569>
 
 # Limits of defect-insertion bounds for slow-phonon pair order in the Holstein model
-Research record: [Limits of defect-insertion bounds for slow-phonon pair order in the Holstein model](https://supermatics.io/research/holstein-defect-insertion-limits).
+Research record: [Limits of defect-insertion bounds for slow-phonon pair order in the Holstein model](https://doi.org/10.5281/zenodo.24385569).
 
 Davis Rens  
-SuperMatics Inc.  
+SuperMatics (acquired 2026)  
 [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)
 
 Paper DOI: [10.5281/zenodo.24385569](https://doi.org/10.5281/zenodo.24385569). Supplement DOI: [10.5281/zenodo.24385573](https://doi.org/10.5281/zenodo.24385573).  
-Source repository: https://github.com/SuperMatics-Inc/holstein-defect-insertion-limits
+Source repository: https://github.com/davrens101/holstein-defect-insertion-limits
 
 ## Scope and evidence
 
@@ -31,7 +33,7 @@ With Python 3.12+, install the pinned replay dependencies and run both modes:
 python -m pip install numpy==2.5.5 scipy==1.18.1 mpmath==1.4.1 python-flint==0.9.0
 (cd replay && python -B replay.py)
 (cd replay && python -B replay.py --all-mutants)
-sha256sum -c MANIFEST.sha256
+grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MANIFEST.sha256 | sha256sum -c -
 ```
 
 The manuscript can be built from `paper/` with Tectonic:
