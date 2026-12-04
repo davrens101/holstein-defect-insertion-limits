@@ -1,6 +1,6 @@
 Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
-README.md and CITATION.cff were edited after release and are excluded from this check.
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24385569>
 
@@ -33,7 +33,7 @@ With Python 3.12+, install the pinned replay dependencies and run both modes:
 python -m pip install numpy==2.5.5 scipy==1.18.1 mpmath==1.4.1 python-flint==0.9.0
 (cd replay && python -B replay.py)
 (cd replay && python -B replay.py --all-mutants)
-grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff)$' MANIFEST.sha256 | sha256sum -c -
+grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MANIFEST.sha256 | sha256sum -c -
 ```
 
 The manuscript can be built from `paper/` with Tectonic:
